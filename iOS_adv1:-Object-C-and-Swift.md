@@ -2,7 +2,7 @@
 표 |
 ---|
 Improved Objective-c|
-Persistence|
+Persistence; Archiving and Copy|
 Runtime dispatch|
 Swift|
 
@@ -67,9 +67,32 @@ NSArray *people = CFBridgingRelease(
  CFSTR("Appleseed"))); 
 ```
 
-### Persistence
+### Persistence; Archiving and Copy
 - 데이터의 persistence는 아래와 같은 방법으로 보장할 수 있다.
 - ![screen shot 2016-06-20 at 14 47 29](https://cloud.githubusercontent.com/assets/7741862/16184276/18b15eb8-36f6-11e6-9e83-09348b2bea8d.png)
 - **[얕은복사와 깊은복사](https://github.com/Kyoo32/iOS-basic/wiki/iOS_basic4%3A-object-and-Memory-management)** 참조
+- 얕은복사를 위해 NSCopying, 깊은복사를 위해 NSCoding 프로토콜을 각각 구현해야한다.
+- Keyed Archiving을 위해 객체는 NSCoding 프로토콜을 반드시 구현해야 한다.
+* NSCoding example
+```objectc
+- (void)encodeWithCoder:(NSCoder *)coder {
+ [coder encodeObject:name forKey:@"name"];
+ [coder encodeObject:nemesis forKey:@"nemesis"];
+ [coder encodeInteger:model forKey:@"model"];
+}
+- (id)initWithCoder:(NSCoder *)coder {
+ self = [super init];
+ name = [[coder decodeObjectForKey:@"name"] copy];
+ nemesis = [[coder decodeObjectForKey:@"nemesis"] retain];
+ model = [coder decodeIntegerForKey:@"model"];
+ return self;
+}
+```
+- 직렬화는 객체만 저정할 수 있는 반면, 아카이빙은 모든 값을 저장할 수 있다.
+    - 아카이빙은 루트 객체를 기준 아래 모든 객체트리를 저장하기 때문에 참조싸이클이 생기지 않는다.
+    - interface builder, XIB파일이 아카이빙을 하는 대표적인 예이다.
+    - [아카이빙](https://github.com/Kyoo32/iOS-basic/wiki/chapter38%3A-Archiving) 참조
+    * array, dictionary의 writeToFile메소드는 스트링, 숫자 등만 엘리먼트가 될 수 있다. 대표적인 예는 info.plist
+
 
 
