@@ -67,5 +67,9 @@ NSArray *people = CFBridgingRelease(
  CFSTR("Appleseed"))); 
 ```
 
+### Persistence
+- 데이터의 persistence는 아래와 같은 방법으로 보장할 수 있다.
+- ![screen shot 2016-06-20 at 14 47 29](https://cloud.githubusercontent.com/assets/7741862/16184276/18b15eb8-36f6-11e6-9e83-09348b2bea8d.png)
+- **[얕은복사와 깊은복사](https://github.com/Kyoo32/iOS-basic/wiki/iOS_basic4%3A-object-and-Memory-management)** 참조
 
 
