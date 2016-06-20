@@ -109,4 +109,8 @@ NSArray *people = CFBridgingRelease(
 
 ### Swift
 * 현재 기준 버전3 [Apple Swift3 Guide](https://developer.apple.com/library/prerelease/content/documentation/Swift/Conceptual/Swift_Programming_Language/index.html)
+- objectC와 독립적으로 run될 수 있다.
+    - ![screen shot 2016-06-20 at 15 16 20](https://cloud.githubusercontent.com/assets/7741862/16184774/05afb43c-36fa-11e6-8bf1-aa9a67d413f0.png)
+
+
 
