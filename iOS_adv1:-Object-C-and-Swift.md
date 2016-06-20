@@ -94,5 +94,15 @@ NSArray *people = CFBridgingRelease(
     - [아카이빙](https://github.com/Kyoo32/iOS-basic/wiki/chapter38%3A-Archiving) 참조
     * array, dictionary의 writeToFile메소드는 스트링, 숫자 등만 엘리먼트가 될 수 있다. 대표적인 예는 info.plist
 
+### Runtime dispatch
+* Runtime 알아보기
+    - ![screen shot 2016-06-20 at 15 03 36](https://cloud.githubusercontent.com/assets/7741862/16184599/9031cb88-36f8-11e6-83c3-ea39c4261065.png)
+    - ![screen shot 2016-06-20 at 15 03 56](https://cloud.githubusercontent.com/assets/7741862/16184603/9731c988-36f8-11e6-9a1a-689aea1cbd04.png)
+    - ![screen shot 2016-06-20 at 15 07 58](https://cloud.githubusercontent.com/assets/7741862/16184636/db806cd4-36f8-11e6-9f1c-95ec3a7a4a32.png)
+    - 메소드 변화
+        - ![screen shot 2016-06-20 at 15 03 43](https://cloud.githubusercontent.com/assets/7741862/16184671/3891cee0-36f9-11e6-9eb3-a2c07d242f0b.png)
 
-
+* Runtime dispatch method
+- 런타임 내에 코드를 조작하고 싶을 때 사용한다
+    - ![screen shot 2016-06-20 at 15 12 36](https://cloud.githubusercontent.com/assets/7741862/16184702/7511014c-36f9-11e6-8ac5-2d3e0da75819.png)
+    - ![screen shot 2016-06-20 at 15 12 42](https://cloud.githubusercontent.com/assets/7741862/16184703/765a0ff8-36f9-11e6-8ecf-e27f038a09b9.png)
