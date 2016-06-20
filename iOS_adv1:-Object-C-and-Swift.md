@@ -55,3 +55,17 @@ id oldObject = _storage[key];
  _storage[key] = newObject; 
 ```
 
+* 명시적인 소유권 이전
+```objectc
+///////////////////////////////////before
+ NSArray *people = (__bridge_transfer NSArray *)
+ ABAddressBookCopyPeopleWithName(addressBook,
+ CFSTR("Appleseed")); 
+//////////////////////////////////after
+NSArray *people = CFBridgingRelease(
+ ABAddressBookCopyPeopleWithName(addressBook,
+ CFSTR("Appleseed"))); 
+```
+
+
+
