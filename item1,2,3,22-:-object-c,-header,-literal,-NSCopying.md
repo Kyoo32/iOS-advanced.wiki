@@ -32,4 +32,27 @@ NSCopying Protocol|
 * 포워드 선언을 사용하는 것은 서로를 참조하는 클래스 문제를 완화한다.
 * 클래스가 사용하는 프로토콜 선언은 포워딩을 사용하면 안된다. 프로토콜의 메서드를 볼 수 있어야 하기 때문이다.
 
+### Literal
+리터럴 문법은 객체를 간단하게 생성할 수 있게 한다.
+* 숫자, 문자열, 배열, 딕셔너리, 표현식 리터럴문법이 존재한다.
+* 배열과 딕셔너리의 객체 요소는 문자열을 제외하고 Foundation 프래임워크의 클래스여야 한다.
+```objectc
+//숫자
+NSNumber *intNumber = @1;
+NSNumber *floatNumber = @2.5f;
 
+//문자
+NSNumber *charNumber =@'a';
+
+//문자열
+NSString *someString = @"Effective Objective-c 2.0";
+
+//배열
+NSArray *array = @[object1, object2, object3];
+array[1] // object2 (subscripting)
+
+//딕셔너리
+NSDictionary *personDic = @{@"firstname" :@"Matt", @"lastname" : @"Burak", @"age" : @28 };
+personDic[@"firstname"] // @"Matt" (subscripting)
+``` 
+* 배열과 딕셔너리 생성시, 메서드와 다르게 리터럴문법은 생성하려는 객체 중 단 하나라도 nil이면 예외를 던진다. 따라서 좀 더 안전하다고 할 수 있다.
