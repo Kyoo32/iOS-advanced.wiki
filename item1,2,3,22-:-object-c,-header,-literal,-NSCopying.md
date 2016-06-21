@@ -74,3 +74,11 @@ personDic[@"firstname"] // @"Matt" (subscripting)
 런타임에 오프셋을 찾는다.<br />
 따라서 클래스 정의가 바뀌어도 오프셋 불일치가 일어나지 않는다.<br />
 또한 런타임 중 클래스에 인스턴스 변수를 추가할 수 있다.<br />
+
+### NSCopying Protocol
+* 기본적으로 얕은복사
+* 객체를 복사할 필요가 있으면 NSCopying protocol을 구현 
+    - copyWithZone:
+* 객체가 가변, 불변 둘 다 될 수 있으면, NSCopying과 함께 NSMutableCopying도 구현한다.
+* 깊은 복사는 따로 메소드를 만든다. 
+
