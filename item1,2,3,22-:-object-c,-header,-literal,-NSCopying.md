@@ -56,3 +56,13 @@ NSDictionary *personDic = @{@"firstname" :@"Matt", @"lastname" : @"Burak", @"age
 personDic[@"firstname"] // @"Matt" (subscripting)
 ``` 
 * 배열과 딕셔너리 생성시, 메서드와 다르게 리터럴문법은 생성하려는 객체 중 단 하나라도 nil이면 예외를 던진다. 따라서 좀 더 안전하다고 할 수 있다.
+
+### Property 
+프로퍼티는 객체의 데이털를 캡슐화하는 방법을 제공한다.
+- 컴파일러가 접근자 메서드(accessor method) 자동 생성
+    - 원하지 않는다면 @dynamic 키워드 입력
+* Property 속성
+- 원자성
+- 읽기/쓰기
+- 메모리 관리 symantic
+
