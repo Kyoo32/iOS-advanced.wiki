@@ -103,7 +103,7 @@ NSArray *people = CFBridgingRelease(
         - ![screen shot 2016-06-20 at 15 03 43](https://cloud.githubusercontent.com/assets/7741862/16184671/3891cee0-36f9-11e6-9eb3-a2c07d242f0b.png)
 
 * Dynamic dispatch method
-- 런타임 내에 코드를 조작하고 싶을 때 사용한다
+    - 런타임 내에 코드를 조작하고 싶을 때 사용한다
     - ![screen shot 2016-06-20 at 15 12 36](https://cloud.githubusercontent.com/assets/7741862/16184702/7511014c-36f9-11e6-8ac5-2d3e0da75819.png)
     - ![screen shot 2016-06-20 at 15 12 42](https://cloud.githubusercontent.com/assets/7741862/16184703/765a0ff8-36f9-11e6-8ecf-e27f038a09b9.png)
 
