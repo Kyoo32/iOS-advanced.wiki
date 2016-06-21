@@ -1,4 +1,4 @@
-### Keyword
+#### Keyword
 table|
 ---|
 Messaging structure|
@@ -7,3 +7,15 @@ Literal|
 Property|
 nonfragile ABI|
 NSCopying Protocol|
+
+### Messaging structure
+
+* Object-c는 객체지향언어이지만 함수호출이 아닌 메시징 구조를 사용한다.
+* 메세징 구조는 런타임이 실행할 코드를 정한다. (동적 바인딩)
+    - lookup in polymorphism with a virtual table
+* 이외 Object-c 특징
+    - 객체의 메모리는 항상 스택이 아닌 힙공간에 할당된다.
+    - 힙에 할당된 메모리는 런타임이 참초세기라는 메모리 관리 아키텍처를 이용해 관리한다.
+    - c 구조체타입도 사용한다
+        - Object-c 객체는 힙 메모리 할당/해체와 같은 부하를 수반한다.
+        - 구조체타입은 비객체 타입만 사용하기 때무에 부하가 적다.
