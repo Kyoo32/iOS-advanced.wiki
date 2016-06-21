@@ -49,7 +49,7 @@ NSString *someString = @"Effective Objective-c 2.0";
 
 //배열
 NSArray *array = @[object1, object2, object3];
-array[1] // object2 (subscripting)
+array[1]// object2 (subscripting)
 
 //딕셔너리
 NSDictionary *personDic = @{@"firstname" :@"Matt", @"lastname" : @"Burak", @"age" : @28 };
@@ -62,7 +62,15 @@ personDic[@"firstname"] // @"Matt" (subscripting)
 - 컴파일러가 접근자 메서드(accessor method) 자동 생성
     - 원하지 않는다면 @dynamic 키워드 입력
 * Property 속성
-- 원자성
-- 읽기/쓰기
-- 메모리 관리 symantic
+    - 원자성
+        - nonatomic / atomic
+        - iOS는 nonatomic을 권장
+    - 읽기/쓰기
+    - 메모리 관리 semantics
+        - 인스턴트변수의 프로퍼티는 시멘틱을 가지고 있어야 한다.
 
+### nonfragile ABI
+특별한 인스턴스 변수가 메모리 오프셋을 가지고 있는 클래스 객체를 가진다.<br />
+런타임에 오프셋을 찾는다.<br />
+따라서 클래스 정의가 바뀌어도 오프셋 불일치가 일어나지 않는다.<br />
+또한 런타임 중 클래스에 인스턴스 변수를 추가할 수 있다.<br />
