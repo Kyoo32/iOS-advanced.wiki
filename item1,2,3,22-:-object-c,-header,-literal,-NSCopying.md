@@ -19,3 +19,13 @@ NSCopying Protocol|
     - c 구조체타입도 사용한다
         - Object-c 객체는 힙 메모리 할당/해체와 같은 부하를 수반한다.
         - 구조체타입은 비객체 타입만 사용하기 때무에 부하가 적다.
+
+### Forward Class Declaration
+```objectc
+//in header file, use as below
+@class "name";
+//not
+#import <name.h>
+```
+
+
