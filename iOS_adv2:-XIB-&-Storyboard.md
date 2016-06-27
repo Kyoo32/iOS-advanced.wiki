@@ -39,6 +39,43 @@ UIViewController *aViewController = [[UIViewController alloc] initWithNibName:@"
     - ![screen shot 2016-06-27 at 14 54 19](https://cloud.githubusercontent.com/assets/7741862/16370021/56dc8a56-3c77-11e6-99f9-3424726ca71d.png)
 
 ### Storyboard
- 
+* Storyboard란
+    - xib와 달리 flow를 만들수 있다.
+        - xib와 구성요소는 비슷하지만, xml형식이 다르다.
+    - Scene과 Segue로 구성된다.
+        - scene : 
+        - ![screen shot 2016-06-27 at 14 54 57](https://cloud.githubusercontent.com/assets/7741862/16370025/620d7016-3c77-11e6-8840-aff6636cbf3b.png)
+        - segue :
+        - ![screen shot 2016-06-27 at 14 55 03](https://cloud.githubusercontent.com/assets/7741862/16370031/6758525c-3c77-11e6-9518-46d7482ab38d.png)
+* XML
+    - ![screen shot 2016-06-27 at 14 55 09](https://cloud.githubusercontent.com/assets/7741862/16370036/6db1f036-3c77-11e6-959e-c42a6fa1f107.png)
+    - storyboard : ~cocoaTouch.Storyboard.XIB 
+    - XIB : ~cocoaTouch.XIB
+* App bundle 내 저장형태
+    - ![screen shot 2016-06-27 at 14 55 20](https://cloud.githubusercontent.com/assets/7741862/16370039/71b0603c-3c77-11e6-8950-f9ae43680008.png)
+* Storyboard archiving
+    - ![screen shot 2016-06-27 at 14 55 26](https://cloud.githubusercontent.com/assets/7741862/16370045/79769232-3c77-11e6-942b-228c6ad9177b.png)
+    - xib와 거의 유사하다
+* Storyboard 사용하기
+```objectc
+//번들에서 특정 스토리보드 파일을 불러오는 경우
++ (UIStoryboard *)storyboardWithName:(NSString *)name
+ bundle:(NSBundle *)storyboardBundleOrNil
+//스토리보드 객체에서 시작 지점의 뷰 컨트롤러 객체 만들기
+- (__kindofUIViewController *)instantiateInitialViewController
+//스토리보드 객체에서 특정 이름의 뷰 컨트롤러 객체 만들기
+- (__kindofUIViewController *)instantiateViewControllerWithIdentifier:
+(NSString *)identifier
+```
+* Storyboard 장/단점
+    - ![screen shot 2016-06-27 at 14 55 38](https://cloud.githubusercontent.com/assets/7741862/16370048/8798292a-3c77-11e6-9162-1b5247611524.png)
+
+
+### UI by Code
+- code로 구현되는 ui의 범위는 interface builder보다 훨씬 크다.
+- 모든 UI 코드는 [애플 공식 문서](https://developer.apple.com/library/prerelease/content/samplecode/UICatalog/Introduction/Intro.html#//apple_ref/doc/uid/DTS40007710)에서 참조할 수 있다.
+
+## 구현 방법 선택시 고려할 사항 
+    - ![screen shot 2016-06-27 at 14 55 47](https://cloud.githubusercontent.com/assets/7741862/16370050/8c7634d2-3c77-11e6-933a-3347342c2d46.png)
 
 
