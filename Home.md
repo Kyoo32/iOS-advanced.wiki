@@ -10,3 +10,4 @@ Study of [Effective Object-c 2.0](http://www.kyobobook.co.kr/product/detailViewK
 table of contents|
 ----|
 [[item1,2,3,22 : object-c, header, literal, NSCopying]] |
+[[item4,5 : define보다 static const, enum]]|
