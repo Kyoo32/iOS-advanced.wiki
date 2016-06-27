@@ -22,4 +22,23 @@ code|
     - 코드로 조작할 때는 initWithFrame을 사용한다.
     - ![screen shot 2016-06-27 at 14 54 00](https://cloud.githubusercontent.com/assets/7741862/16370019/51fb8c80-3c77-11e6-9303-64c61f8ffe20.png)
 
+* XIB 사용하기 <br />
+1 NSBundle
+```objectc
+NSArray* nibObjects = [[NSBundle mainBundle] loadNibNamed:@“NXMyView" owner:self options:nil];
+UIView *nibView = [nibObjects objectAtIndex:0];
+```
+
+2 UIViewController
+
+```objectc
+UIViewController *aViewController = [[UIViewController alloc] initWithNibName:@"NXMyView" bundle:nil];
+[self.detailView addSubview:aViewController.view];
+```
+* XIB 장/단점
+    - ![screen shot 2016-06-27 at 14 54 19](https://cloud.githubusercontent.com/assets/7741862/16370021/56dc8a56-3c77-11e6-99f9-3424726ca71d.png)
+
+### Storyboard
+ 
+
 
