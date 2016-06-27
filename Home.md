@@ -3,6 +3,7 @@ Summary of iOS-advanced lecture
 table of contents|
 ----|
 [[iOS_adv1: Object-C and Swift]] |
+[[iOS_adv2: XIB & Storyboard]]|
 
 Study of [Effective Object-c 2.0](http://www.kyobobook.co.kr/product/detailViewKor.laf?mallGb=KOR&ejkGb=KOR&linkClass=&barcode=9788966261086&orderClick=JM8)
 
