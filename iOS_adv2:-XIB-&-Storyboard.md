@@ -76,6 +76,6 @@ UIViewController *aViewController = [[UIViewController alloc] initWithNibName:@"
 - 모든 UI 코드는 [애플 공식 문서](https://developer.apple.com/library/prerelease/content/samplecode/UICatalog/Introduction/Intro.html#//apple_ref/doc/uid/DTS40007710)에서 참조할 수 있다.
 
 ## 구현 방법 선택시 고려할 사항 
-    - ![screen shot 2016-06-27 at 14 55 47](https://cloud.githubusercontent.com/assets/7741862/16370050/8c7634d2-3c77-11e6-933a-3347342c2d46.png)
+- ![screen shot 2016-06-27 at 14 55 47](https://cloud.githubusercontent.com/assets/7741862/16370050/8c7634d2-3c77-11e6-933a-3347342c2d46.png)
 
 
