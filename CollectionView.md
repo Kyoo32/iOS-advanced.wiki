@@ -13,7 +13,7 @@
 * Smooth scrolling
     - Combating choppy scrolling in your app 
 * Improvement to self-sizing cells
-* Interactive reordering
+* Interactive reordering <br />
 참고 : [wwdc2016 session219](https://developer.apple.com/videos/play/wwdc2016/219/)
 
 
