@@ -7,7 +7,7 @@ equality|
 cluster pattern|
 obj_association|
 
-# property
+## property
 
 - 컴파일 시간에 오프셋을 계산하는 코드는 클래스 정의를 변경했을 때, 재컴파일 하기 전까지 깨진 상태일 수 있다. : incompatibility
 - 오브젝트-c는 오프셋을 저장하고 있는 클래스 객체를 가진 특별 인스턴스 변수를 만들어 이 문제를 해결한다. : isa
