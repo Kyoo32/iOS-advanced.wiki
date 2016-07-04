@@ -1,0 +1,42 @@
+### keyword
+
+table|
+---|
+property |
+equality|
+cluster pattern|
+obj_association|
+
+# property
+
+- 컴파일 시간에 오프셋을 계산하는 코드는 클래스 정의를 변경했을 때, 재컴파일 하기 전까지 깨진 상태일 수 있다. : incompatibility
+- 오브젝트-c는 오프셋을 저장하고 있는 클래스 객체를 가진 특별 인스턴스 변수를 만들어 이 문제를 해결한다. : isa
+- @property는 자동으로 accessor method를 만들어준다
+
+```objectc
+@interface EOCPerson : NSObject {
+@property NSString* firstName;
+@property NSString* lastName;
+@end
+
+
+//accessor method
+@interface EOCPerson : NSObject {
+- (NSString*)firstName;
+- (void)setFirstName(NSString*)firstName;
+- (NSString*)lastName;
+- (void)setLastName(NSString*)lastName;
+@end
+```
+- 인스턴스 변수에 접근하기 : 직접 or accessor method
+    - 직접접근
+       - 예) _name
+    - accessor method(property) 사용
+        - 예) self.name
+    - 직접 접근 하는 방법은 메서드 호출을 사용하지 않기 때문에, 확실히 빠르다.
+    - 직접 접근은 세터에 정의된 메모리 관리 시멘틱을 무시한다. 즉, 새로운 값은 리테인되고 이전 값은 릴리즈된다.
+    - 직접접근은 key-value observing알람이 발생하지 않을 수 있다.
+    - property는 디버깅이 상대적으로 쉽다.
+    - **내부에서 인스턴스 변수를 읽을 때는 직접 접근하고, 쓸 때는 프로퍼티 이용하는 것을 권장한다.**
+
+
