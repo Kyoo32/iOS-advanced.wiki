@@ -2,12 +2,12 @@
 
 table|
 ---|
-property |
-equality|
-cluster pattern|
+Property |
+Equality|
+Class Cluster pattern|
 obj_association|
 
-## property
+## Property
 
 - 컴파일 시간에 오프셋을 계산하는 코드는 클래스 정의를 변경했을 때, 재컴파일 하기 전까지 깨진 상태일 수 있다. : incompatibility
 - 오브젝트-c는 오프셋을 저장하고 있는 클래스 객체를 가진 특별 인스턴스 변수를 만들어 이 문제를 해결한다. : isa
@@ -53,3 +53,16 @@ obj_association|
 
 ## Equality
 - 참고 : [basic-wiki](https://github.com/Kyoo32/iOS-basic/wiki/iOS_basic4%3A-object-and-Memory-management)
+- '=='는 identity비교
+- 자신이 만든 클래스 동등비교는 반드시 구현해야 한다.
+    - isEqual
+        - (BOOL)isEqual:(id)object;
+        - (NSUInteger)hash;
+    - deep copy비교는 정확성을 높이지만, 성능 문제가 있다.
+        - key를 지정하고, 이를 비교한다.
+        - 상황과 제한에 따라 key를 잘 선택해야 한다.
+
+## Class Cluster pattern
+- 예시
+    - ![screen shot 2016-07-04 at 15 10 51](https://cloud.githubusercontent.com/assets/7741862/16552143/8a806f9e-41f9-11e6-95d7-4baa8fd70a19.png)
+
