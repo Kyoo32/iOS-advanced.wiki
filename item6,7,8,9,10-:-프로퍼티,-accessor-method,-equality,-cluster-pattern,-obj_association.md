@@ -63,6 +63,12 @@ obj_association|
         - 상황과 제한에 따라 key를 잘 선택해야 한다.
 
 ## Class Cluster pattern
+- 클래스 클러스터 패턴은 추상 기본 클래스 뒷편에 상세 구현을 숨길 수 있는 방법이다.
+- 클러스터된 클래스를 사용하려면, 숨겨진 클래스가 많기 때문에, 상속보다 확장을 권장한다.
+    - 확장방법
+        - 카테고리 : extenson, 코드를 나눌 수 있다.
+        - 프로토콜 : 메소드를 묶을 수 있다.
+            - 스위프트는 protocol-oriented-programming 지향 
 - 예시
     - ![screen shot 2016-07-04 at 15 10 51](https://cloud.githubusercontent.com/assets/7741862/16552143/8a806f9e-41f9-11e6-95d7-4baa8fd70a19.png)
 
