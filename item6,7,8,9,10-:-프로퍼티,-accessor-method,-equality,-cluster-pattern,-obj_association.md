@@ -11,7 +11,15 @@ obj_association|
 
 - 컴파일 시간에 오프셋을 계산하는 코드는 클래스 정의를 변경했을 때, 재컴파일 하기 전까지 깨진 상태일 수 있다. : incompatibility
 - 오브젝트-c는 오프셋을 저장하고 있는 클래스 객체를 가진 특별 인스턴스 변수를 만들어 이 문제를 해결한다. : isa
-- @property는 자동으로 accessor method를 만들어준다
+    - 선언시 객체 크기를 shallow size라고 한다.
+- @private을 쓰고 싶으면, 구현파일에 쓴다
+- '_'는 local variable과 구분하기 위해 쓴다.
+- readonly 속성이라도, 객체 내에서 직접접근하여 setting할 수 있다.
+- @property attribute
+    - pointer : assign / unsafe_unretained
+    - object : strong / weak
+- @property는 자동으로 accessor method를 만들어준다.
+
 
 ```objectc
 @interface EOCPerson : NSObject {
@@ -28,6 +36,9 @@ obj_association|
 - (void)setLastName(NSString*)lastName;
 @end
 ```
+- @dynamic 키워드로 접근자 매소드 자동 생성을 막을 수 있다.
+    - 최근에는 잘 쓰이지 않는다.
+    - core data의 model type 선택시 사용할 수 있다.
 - 인스턴스 변수에 접근하기 : 직접 or accessor method
     - 직접접근
        - 예) _name
@@ -40,3 +51,5 @@ obj_association|
     - **내부에서 인스턴스 변수를 읽을 때는 직접 접근하고, 쓸 때는 프로퍼티 이용하는 것을 권장한다.**
 
 
+## Equality
+- 참고 : [basic-wiki](https://github.com/Kyoo32/iOS-basic/wiki/iOS_basic4%3A-object-and-Memory-management)
