@@ -11,6 +11,7 @@ table of contents|
 ----|
 [[item1,2,3,22 : object-c, header, literal, NSCopying]] |
 [[item4,5 : 상수 사용하기, enum]]|
+[[item6,7,8,9,10 : 프로퍼티, accessor method, equality, cluster pattern, obj_association]]|
 
 Unit of Study
 
